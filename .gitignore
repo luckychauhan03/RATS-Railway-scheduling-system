@@ -1,0 +1,17 @@
+
+# Compiled files
+*.o
+*.exe
+*.out
+rats
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
